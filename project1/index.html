@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Spotify</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <ul>
+        <li class="brand">
+          <img src="spotifylogo.png" alt="Spotify" />
+          Spotify
+        </li>
+
+        <li>Home</li>
+        <li>About</li>
+      </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+      <div class="songList">
+        <h1>Best of NCS - No Copyright Sounds</h1>
+
+        <!-- Song 1 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Salam-e-Ishq</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              05:34
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 2 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Let Me Love You</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              04:20
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 3 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Shape of You</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              03:53
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 4 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Faded</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              03:32
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 5 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Despacito</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              04:41
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 6 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>Believer</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              03:24
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+
+        <!-- Song 7 -->
+        <div class="songItem">
+          <img src="song.jpg" alt="Song" />
+          <span>On My Way</span>
+
+          <span class="songlistplay">
+            <span class="timestamp">
+              03:13
+              <i class="fa-solid fa-circle-play songItemPlay"></i>
+            </span>
+          </span>
+        </div>
+      </div>
+
+      <div class="songBanner"></div>
+    </div>
+
+    <!-- Bottom Music Player -->
+    <div class="button">
+      <!-- Progress Bar -->
+      <input type="range" id="myProgressBar" min="0" max="100" value="0" />
+
+      <!-- Music Controls -->
+      <div class="icons">
+        <i class="fa-solid fa-backward" id="previous"></i>
+
+        <i class="fa-solid fa-circle-play" id="masterplay"></i>
+
+        <i class="fa-solid fa-forward" id="next"></i>
+      </div>
+
+      <!-- Song Information -->
+      <div class="songinfo">
+        <img src="song.jpg" width="42px" alt="Song" />
+
+        <span>Salam-e-Ishq</span>
+      </div>
+    </div>
+
+    <!-- Font Awesome -->
+    <script
+      src="https://kit.fontawesome.com/ff34800eb4.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+  </body>
+</html>

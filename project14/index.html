@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="timer-card">
+      <h1>Focus Timer</h1>
+      <p class="subtitle">Focus on one task at a time.</p>
+
+      <div class="modes">
+        <button id="focusBtn" class="mode active">Focus 25 min</button>
+        <button id="breakBtn" class="mode">Break 5 min</button>
+      </div>
+
+      <div id="timer" class="timer">25:00</div>
+      <p id="status" role="status">Ready to focus?</p>
+
+      <div class="controls">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn" disabled>Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

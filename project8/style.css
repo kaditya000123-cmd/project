@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: #f0f6fc;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+}
+
+h1 {
+  color: #58a6ff;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #8b949e;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  background: #161b22;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 18px;
+  background: #238636;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #2ea043;
+}
+
+#message {
+  min-height: 24px;
+  color: #f0883e;
+}
+
+.profile-card {
+  margin-top: 20px;
+  padding: 25px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+
+.profile-card[hidden] {
+  display: none;
+}
+
+#avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #30363d;
+  object-fit: cover;
+}
+
+.profile-card h2 {
+  margin-bottom: 5px;
+}
+
+.username {
+  color: #8b949e;
+}
+
+#bio {
+  line-height: 1.6;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.stats strong {
+  font-size: 22px;
+  color: #58a6ff;
+}
+
+.stats span {
+  color: #8b949e;
+  font-size: 13px;
+}
+
+#profileLink {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #21262d;
+  color: #58a6ff;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+#profileLink:hover {
+  background: #30363d;
+}
+
+@media (max-width: 450px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stats strong {
+    font-size: 18px;
+  }
+
+  .stats span {
+    font-size: 11px;
+  }
+}

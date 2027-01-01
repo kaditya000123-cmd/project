@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopZone | Online Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <a class="logo" href="#">ShopZone.</a>
+      <button id="cartToggle" class="cart-button">
+        🛒 Cart <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">YOUR DAILY SHOPPING DESTINATION</p>
+        <h1>Find your next favourite.</h1>
+        <p>Discover useful products at great prices.</p>
+      </section>
+
+      <section class="shop-layout">
+        <div class="products-section">
+          <div class="toolbar">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search products..."
+            />
+
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Fashion">Fashion</option>
+              <option value="Home">Home</option>
+            </select>
+          </div>
+
+          <p id="productMessage"></p>
+          <div id="productList" class="product-grid"></div>
+        </div>
+
+        <aside id="cartPanel" class="cart-panel">
+          <h2>Your Cart</h2>
+          <div id="cartItems"></div>
+
+          <div class="cart-total">
+            <span>Total</span>
+            <strong id="cartTotal">₹0</strong>
+          </div>
+
+          <button id="checkoutBtn" class="checkout-button">Checkout</button>
+
+          <p class="cart-note">Demo store — no real payment is taken.</p>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

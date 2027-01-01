@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #10131c;
+  color: white;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  padding: 28px;
+  background: #1c2130;
+  border: 1px solid #343b50;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 27px;
+  color: #a99bff;
+  text-align: center;
+}
+
+.container > p {
+  text-align: center;
+  color: #b6bdd0;
+}
+
+.password-box {
+  display: flex;
+  gap: 8px;
+  margin: 25px 0 5px;
+}
+
+#password {
+  width: 0;
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #444d65;
+  border-radius: 8px;
+  background: #111522;
+  color: #a99bff;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#copyBtn {
+  padding: 0 15px;
+  background: #343b50;
+  color: white;
+}
+
+#copyBtn:hover {
+  background: #454e68;
+}
+
+#message {
+  min-height: 18px;
+  font-size: 13px;
+  color: #7ee6a2;
+}
+
+.length-box {
+  margin: 22px 0;
+}
+
+.length-box label {
+  color: #e1e5f0;
+}
+
+#lengthValue {
+  float: right;
+  color: #a99bff;
+  font-weight: bold;
+}
+
+#length {
+  width: 100%;
+  margin-top: 15px;
+  accent-color: #8c7bff;
+  cursor: pointer;
+}
+
+.options {
+  display: grid;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e1e5f0;
+  cursor: pointer;
+}
+
+.options input {
+  width: 17px;
+  height: 17px;
+  accent-color: #8c7bff;
+  cursor: pointer;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 15px;
+  background: #806bff;
+  color: white;
+  font-size: 16px;
+}
+
+.generate-btn:hover {
+  background: #6c56f0;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #c1b7ff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 400px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+}

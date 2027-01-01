@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>⌨️ Typing Speed Test</h1>
+      <p class="subtitle">Test how fast you can type!</p>
+
+      <div class="stats">
+        <div class="stat">
+          <span>Time</span>
+          <strong id="time">60</strong>
+        </div>
+        <div class="stat">
+          <span>WPM</span>
+          <strong id="wpm">0</strong>
+        </div>
+        <div class="stat">
+          <span>Accuracy</span>
+          <strong id="accuracy">100%</strong>
+        </div>
+      </div>
+
+      <div id="textToType" class="text-box"></div>
+
+      <textarea
+        id="typingInput"
+        placeholder="Start typing the text above..."
+        disabled
+      ></textarea>
+
+      <p id="message" role="status">Press Start to begin.</p>
+
+      <button id="startBtn">Start Test</button>
+      <button id="resetBtn">Restart</button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.quiz-container {
+  width: 100%;
+  max-width: 550px;
+  padding: 30px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+  color: #5b4bdb;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.quiz-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #555;
+  font-size: 14px;
+}
+
+.progress-track {
+  height: 8px;
+  margin: 15px 0 25px;
+  background: #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressBar {
+  width: 0%;
+  height: 100%;
+  background: #6c63ff;
+  transition: width 0.3s;
+}
+
+#question {
+  font-size: 21px;
+  line-height: 1.5;
+  color: #222;
+}
+
+.option-btn {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  text-align: left;
+  font-size: 16px;
+  background: #f5f5ff;
+  border: 2px solid #e0e0f5;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option-btn:hover:not(:disabled) {
+  background: #e9e7ff;
+  border-color: #6c63ff;
+}
+
+.option-btn.correct {
+  background: #d8f8df;
+  border-color: #24963e;
+}
+
+.option-btn.wrong {
+  background: #ffe0e0;
+  border-color: #d93636;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+#feedback {
+  min-height: 24px;
+  font-weight: bold;
+}
+
+#nextButton,
+#restartButton {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  color: white;
+  background: #6c63ff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#nextButton:hover:not(:disabled),
+#restartButton:hover {
+  background: #554bd8;
+}
+
+#resultBox {
+  text-align: center;
+}
+
+#resultBox[hidden] {
+  display: none;
+}
+
+#finalScore {
+  margin: 25px 0;
+  font-size: 22px;
+  color: #5b4bdb;
+  font-weight: bold;
+}
+
+@media (max-width: 450px) {
+  .quiz-container {
+    padding: 20px;
+  }
+
+  #question {
+    font-size: 18px;
+  }
+}

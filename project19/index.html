@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaskFlow - Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>TaskFlow</h1>
+      <span>My Workspace</span>
+    </header>
+
+    <main class="container">
+      <div class="heading">
+        <div>
+          <h2>Project Board</h2>
+          <p>Organize your work, one task at a time.</p>
+        </div>
+      </div>
+
+      <form id="taskForm" class="task-form">
+        <input
+          id="taskInput"
+          type="text"
+          placeholder="Enter a task..."
+          maxlength="100"
+          required
+        />
+
+        <select id="priorityInput">
+          <option value="Low">Low Priority</option>
+          <option value="Medium" selected>Medium Priority</option>
+          <option value="High">High Priority</option>
+        </select>
+
+        <button type="submit">+ Add Task</button>
+      </form>
+
+      <input
+        id="searchInput"
+        class="search"
+        type="search"
+        placeholder="Search tasks..."
+      />
+
+      <p id="message" role="status"></p>
+
+      <section class="board">
+        <div class="column">
+          <h3>📋 To Do <span id="todoCount">0</span></h3>
+          <div class="task-list" id="todo" data-status="todo"></div>
+        </div>
+
+        <div class="column">
+          <h3>⚡ In Progress <span id="progressCount">0</span></h3>
+          <div class="task-list" id="progress" data-status="progress"></div>
+        </div>
+
+        <div class="column">
+          <h3>✅ Done <span id="doneCount">0</span></h3>
+          <div class="task-list" id="done" data-status="done"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova AI Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <h2 class="brand">✦ Nova AI</h2>
+
+        <button id="newChatBtn" class="new-chat">+ New Chat</button>
+
+        <h3>Recent chats</h3>
+        <div id="historyList" class="history-list"></div>
+
+        <p class="sidebar-note">AI Chat Demo</p>
+      </aside>
+
+      <main class="chat-area">
+        <header class="topbar">
+          <button id="menuBtn" class="menu-btn" aria-label="Toggle sidebar">
+            ☰
+          </button>
+          <span>AI Assistant</span>
+          <button id="clearBtn" class="clear-btn">Clear chat</button>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite">
+          <div class="welcome">
+            <div class="sparkle">✦</div>
+            <h1>How can I help you?</h1>
+            <p>Ask a question to get started.</p>
+
+            <div class="suggestions">
+              <button class="suggestion">Explain JavaScript promises</button>
+              <button class="suggestion">Give me a project idea</button>
+              <button class="suggestion">Explain data structures</button>
+            </div>
+          </div>
+        </section>
+
+        <form id="chatForm" class="composer">
+          <textarea
+            id="userInput"
+            rows="1"
+            maxlength="2000"
+            placeholder="Message Nova..."
+            aria-label="Your message"
+            required
+          ></textarea>
+
+          <button id="sendBtn" type="submit" aria-label="Send message">
+            ↑
+          </button>
+
+          <p>Demo interface. Connect an AI backend for real responses.</p>
+        </form>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

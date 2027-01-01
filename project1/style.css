@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Miniver&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  background-color: antiquewhite;
+}
+
+/* Navigation */
+nav {
+  font-family: "Miniver", cursive;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+
+  list-style-type: none;
+
+  height: 65px;
+
+  background-color: black;
+
+  color: white;
+}
+
+nav ul li {
+  padding: 0 12px;
+}
+
+/* Spotify Logo */
+.brand {
+  display: flex;
+  align-items: center;
+
+  font-weight: bold;
+
+  font-size: 1.3rem;
+}
+
+.brand img {
+  width: 44px;
+
+  padding: 0 8px;
+}
+
+/* Main Container */
+.container {
+  min-height: 75vh;
+
+  width: 70%;
+
+  margin: 23px auto;
+
+  padding: 34px;
+
+  display: flex;
+
+  background-color: black;
+
+  background-image: url("cemera.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  color: white;
+
+  border-radius: 12px;
+
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Song List */
+.songList {
+  width: 100%;
+}
+
+.songList h1 {
+  margin-bottom: 20px;
+}
+
+/* Song Item */
+.songItem {
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin: 12px 0;
+
+  padding-right: 15px;
+
+  background-color: white;
+
+  color: black;
+
+  border-radius: 34px;
+}
+
+/* Song Image */
+.songItem img {
+  width: 43px;
+
+  height: 43px;
+
+  margin: 0 23px;
+
+  border-radius: 50%;
+}
+
+/* Time */
+.timestamp {
+  margin: 0 10px;
+}
+
+/* Song Play Button */
+.timestamp i {
+  cursor: pointer;
+
+  margin-left: 8px;
+}
+
+/* Bottom Player */
+.button {
+  position: sticky;
+
+  bottom: 0;
+
+  height: 130px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  background-color: black;
+
+  color: white;
+}
+
+/* Progress Bar */
+#myProgressBar {
+  width: 80vw;
+
+  cursor: pointer;
+}
+
+/* Music Icons */
+.icons {
+  margin-top: 14px;
+}
+
+.icons i {
+  cursor: pointer;
+
+  margin: 0 8px;
+
+  font-size: 20px;
+}
+
+/* Song Information */
+.songinfo {
+  position: absolute;
+
+  left: 10vw;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.songinfo img {
+  border-radius: 50%;
+}
+
+/* Hover Effect */
+.icons i:hover,
+.timestamp i:hover {
+  transform: scale(1.15);
+}
